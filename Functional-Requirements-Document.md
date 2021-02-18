@@ -11,3 +11,4 @@
 | 8 | Customer should be able to create an account for the app | High | None |
 | 9 | Customers should be able to toggle requests for buddies on and off | Med | Required, but can be implemented in different ways | 
 | 10 | Customers should be able to update personal profile settings and account information | High | None |
+| 11 | Minors should be able to verify age with the app before requesting buddies or information for age restricted shows | High | Needs to have a user policy deciding if users under age 18 will be allowed |
