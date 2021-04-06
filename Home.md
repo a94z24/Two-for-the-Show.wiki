@@ -6,3 +6,7 @@
 
 
 [Non-Functional Requirements Document](https://github.com/a94z24/Two-for-the-Show/wiki/Non-Functional-Requirements-Document)
+
+[Login Sequence Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Login-Sequence-Diagram)
+
+[Register Sequence Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Register-Sequence-Diagram)
