@@ -18,7 +18,7 @@ Use Case Diagrams:
 
 [Verify Age Sequence Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Verify-Age-Sequence-Diagram)
 
-[Concert Search Sequence Diagram (Includes "Request Concert Information" from a Third Party Use Case](https://github.com/a94z24/Two-for-the-Show/wiki/Concert-Search-Sequence-Diagram)
+[Concert Search Sequence Diagram (Includes "Request Concert Information" from a Third Party Use Case)](https://github.com/a94z24/Two-for-the-Show/wiki/Concert-Search-Sequence-Diagram)
 
 [Concert Search by Local Interest Sequence Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Concert-Search-Local-Use-Case-Sequence-Diagram)
 
