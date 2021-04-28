@@ -1,6 +1,6 @@
 # Project Documentation for Two-for-the-Show App (Part 2 of assignment)
 
-[Improved Use-Case Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Improved-Use-Case-Diagram)
+[Finalized Use-Case Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Finalized-Use-Case-Diagram)
 
 [Functional Requirements Document](https://github.com/a94z24/Two-for-the-Show/wiki/Functional-Requirements-Document)
 
