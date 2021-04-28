@@ -1,4 +1,4 @@
-# Project Documentation for Two-for-the-Show App (Part 2 of assignment)
+# Project Documentation for Two-for-the-Show App
 
 [Finalized Use-Case Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Finalized-Use-Case-Diagram)
 
