@@ -31,4 +31,5 @@ Use Case Diagrams:
 [Block Users Sequence Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Block-Users-Sequence-Diagram)
 
 Class Diagram:
+
 [Class Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Class-Diagram)
