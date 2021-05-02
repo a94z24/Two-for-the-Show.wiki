@@ -29,3 +29,6 @@ Use Case Diagrams:
 [Toggle Buddy Request Sequence Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Toggle-Buddy-Request-Sequence-Diagram)
 
 [Block Users Sequence Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Block-Users-Sequence-Diagram)
+
+Class Diagram:
+[Class Diagram](https://github.com/a94z24/Two-for-the-Show/wiki/Class-Diagram)
